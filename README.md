@@ -1,16 +1,39 @@
-## Hi there 👋
+# Hi 👋 I'm Shreya Srivastava , a 
 
-<!--
-**shreyasri1108/shreyasri1108** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Data Engineering Enthusiast
 
-Here are some ideas to get you started:
+🔹 Wintel Engineer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🔹 Learning AWS & Data Engineering
+
+🔹 Building SQL Data Warehouse Projects
+
+🔹 Exploring ETL, Data Modeling and Analytics
+
+---
+
+## 🛠️ Skills
+
+- SQL Server
+- AWS
+- ETL
+- Git & GitHub
+- Power BI
+
+---
+
+## 🎯 Current Goals
+
+- Become a Data Engineer
+- Build End-to-End Data Projects
+- Master AWS Services
+- Learn Python for Data Engineering
+
+---
+
+## 📫 Connect With Me
+
+LinkedIn:
+www.linkedin.com/in/shreya-srivastava-2b9b7b227
+
+gmail - shreyasri1108@gmail.com
