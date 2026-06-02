@@ -1,8 +1,10 @@
-# Hi 👋 I'm Shreya Srivastava , a 
+<p align="center">
+  <img src="https://your-banner-image-link">
+</p>
+
+# Hi 👋 I'm Shreya Srivastava , 
 
 ### Data Engineering Enthusiast
-
-🔹 Wintel Engineer
 
 🔹 Learning AWS & Data Engineering
 
